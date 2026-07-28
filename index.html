@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sustainable Living - HTML5 Webpage</title>
+
+<style>
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#f5f5f5;
+margin:0;
+}
+
+.container{
+width:1100px;
+margin:auto;
+background:white;
+padding:20px;
+border:1px solid #999;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px;
+border-bottom:2px solid #ccc;
+}
+
+header img{
+width:120px;
+height:120px;
+border-radius:50%;
+}
+
+header h1{
+color:green;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px;
+background:#e8f5e9;
+}
+
+nav a{
+text-decoration:none;
+font-weight:bold;
+color:green;
+}
+
+.section{
+display:flex;
+gap:20px;
+margin-top:20px;
+}
+
+.left{
+width:35%;
+}
+
+.right{
+width:65%;
+}
+
+.progress-box{
+margin-bottom:20px;
+}
+
+label{
+font-weight:bold;
+}
+
+progress{
+width:100%;
+height:20px;
+}
+
+fieldset{
+margin-bottom:20px;
+padding:15px;
+}
+
+input,select,textarea{
+width:100%;
+padding:7px;
+margin:5px 0 10px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table,th,td{
+border:1px solid gray;
+}
+
+th{
+background:#4CAF50;
+color:white;
+}
+
+th,td{
+padding:10px;
+}
+
+.media{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+margin-top:20px;
+}
+
+iframe{
+width:100%;
+height:300px;
+}
+
+footer{
+margin-top:20px;
+padding:20px;
+text-align:center;
+background:#2e7d32;
+color:white;
+}
+
+button{
+padding:10px 20px;
+background:green;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:darkgreen;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Main Container -->
+
+<div class="container">
+
+<header>
+
+<div>
+<h1>Mr. Green Earth</h1>
+<p>Promoting Sustainable Living</p>
+</div>
+
+</header>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Achievements</a>
+<a href="#">Projects</a>
+<a href="#">Gallery</a>
+
+<input type="search" placeholder="Search">
+
+</nav>
+
+
+<div class="section">
+
+<div class="left">
+
+<h2>Green Skills</h2>
+
+<div class="progress-box">
+<label>Tree Plantation</label>
+<progress value="90" max="100"></progress>
+</div>
+
+<div class="progress-box">
+<label>Water Conservation</label>
+<progress value="85" max="100"></progress>
+</div>
+
+<div class="progress-box">
+<label>Solar Energy</label>
+<progress value="70" max="100"></progress>
+</div>
+
+<div class="progress-box">
+<label>Recycling</label>
+<progress value="95" max="100"></progress>
+</div>
+
+<div class="progress-box">
+<label>Organic Farming</label>
+<progress value="80" max="100"></progress>
+</div>
+
+</div>
+
+
+<div class="right">
+
+<h2>Sustainable Living</h2>
+
+<p>
+Sustainable living means reducing our environmental impact by conserving
+resources, minimizing waste, and using renewable energy. Every small
+action contributes toward a healthier planet.
+</p>
+
+<img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=700"
+width="100%" height="250">
+
+</div>
+
+</div>
+
+<!-- Forms -->
+
+<div class="section">
+
+<div class="left">
+
+<form>
+
+<fieldset>
+
+<legend><b>Personal Information</b></legend>
+
+<label>Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Password</label>
+<input type="password">
+
+<label>Register Number</label>
+<input type="number">
+
+<label>Age</label>
+<input type="number">
+
+<label>Email</label>
+<input type="email">
+
+<label>Phone</label>
+<input type="tel">
+
+<label>Date of Birth</label>
+<input type="date">
+
+<label>Gender</label><br>
+
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<br><br>
+
+<label>Favourite Green Activity</label>
+
+<select>
+
+<option>Tree Plantation</option>
+<option>Cycling</option>
+<option>Organic Farming</option>
+<option>Rain Water Harvesting</option>
+
+</select>
+
+<label>Upload Photo</label>
+<input type="file">
+
+<label>Website</label>
+<input type="url">
+
+<label>Search Topic</label>
+<input type="search">
+
+<label>Month</label>
+<input type="month">
+
+<label>Week</label>
+<input type="week">
+
+<label>Time</label>
+<input type="time">
+
+<label>Date & Time</label>
+<input type="datetime-local">
+
+<label>Energy Saving Level</label>
+<input type="range">
+
+<input type="hidden" value="student">
+
+<br>
+
+<input type="checkbox"> I agree with Sustainable Living.
+
+<br><br>
+
+<input type="submit">
+<input type="reset">
+
+</fieldset>
+
+</form>
+
+</div>
+
+<div class="right">
+
+<fieldset>
+
+<legend><b>Contact Information</b></legend>
+
+<label>Address</label>
+
+<textarea rows="5"></textarea>
+
+<label>State</label>
+
+<select>
+
+<option>Tamil Nadu</option>
+<option>Kerala</option>
+<option>Karnataka</option>
+
+</select>
+
+<label>Pincode</label>
+
+<input type="number">
+
+<label>Comments</label>
+
+<textarea rows="6"></textarea>
+
+<button>Submit</button>
+
+</fieldset>
+
+</div>
+
+</div>
+
+<!-- Table -->
+
+<h2>Benefits of Sustainable Living</h2>
+
+<table>
+
+<tr>
+
+<th>Practice</th>
+<th>Benefit</th>
+
+</tr>
+
+<tr>
+
+<td>Tree Plantation</td>
+<td>Improves air quality</td>
+
+</tr>
+
+<tr>
+
+<td>Solar Energy</td>
+<td>Reduces electricity cost</td>
+
+</tr>
+
+<tr>
+
+<td>Rainwater Harvesting</td>
+<td>Saves water</td>
+
+</tr>
+
+<tr>
+
+<td>Recycling</td>
+<td>Reduces waste</td>
+
+</tr>
+
+</table>
+
+
+<div class="media">
+
+<div>
+
+<h2>Audio</h2>
+
+<audio controls>
+
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+
+</audio>
+
+</div>
+
+<div>
+
+<h2>Video</h2>
+
+<video controls width="100%">
+
+<source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+</div>
+
+<br>
+
+<div class="media">
+
+<div>
+
+<h2>Embed PDF</h2>
+
+<embed
+src="https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf"
+type="application/pdf"
+width="100%"
+height="300">
+
+</div>
+
+<div>
+
+<h2>Location</h2>
+
+<iframe
+src="https://maps.google.com/maps?q=coimbatore&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+© 2026 Sustainable Living | HTML5 Web Technology Lab
+</p>
+
+<p>
+
+Visit
+
+<a href="https://sdgs.un.org/goals" target="_blank" style="color:white;">
+United Nations Sustainable Development Goals
+</a>
+
+</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
